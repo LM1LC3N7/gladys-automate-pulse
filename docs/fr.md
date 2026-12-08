@@ -81,3 +81,5 @@ bouger.
   et 5 minutes, jamais plus vite que l'intervalle de lecture, redémarrage
   compris.
 - Rien n'est secret ici : le hub n'a pas de mot de passe.
+
+Rollease Acmeda et son logo sont des marques de Rollease Acmeda Group. Cette intégration est non officielle, sans lien avec Rollease Acmeda Group ni approuvée par Rollease Acmeda Group.

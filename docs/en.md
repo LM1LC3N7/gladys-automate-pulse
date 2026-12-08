@@ -77,3 +77,5 @@ A shade is never a switch: a "turn everything off" never moves it.
   6 hours; other failures are retried after 10 s, 30 s, 1, 2 and 5 minutes,
   never sooner than the read interval, a restart included.
 - Nothing is a secret here: the hub has no password.
+
+Rollease Acmeda and its logo are trademarks of Rollease Acmeda Group. This integration is unofficial and is not affiliated with, endorsed or sponsored by Rollease Acmeda Group.

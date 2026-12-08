@@ -62,6 +62,7 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- 2026-12-08 — Logo: permitted; no terms or logo clause on https://www.rolleaseacmeda.com; logo from the site header https://ik.imagekit.io/isclzlt7q/rolleaseacmeda_production/images/brand_rollease-acmeda.png; legal entity not shown (footer: Rollease Acmeda US), to be checked
 - **SDK `^0.16.1`** (2026-11-24, migration wave 9): it adds the ai, tts and
   music types, and its fake Gladys refuses a feature without a name, boolean
   `read_only`/`has_feedback` or finite `min`/`max`; no effect here

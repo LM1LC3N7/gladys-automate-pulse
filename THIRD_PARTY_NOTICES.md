@@ -51,3 +51,5 @@ as aiopulse2 does.
 `test/helpers/selfSigned.js` (from gladys-elk-m1) come from integrations of
 the same author, under the Apache License 2.0 of this repository (the
 `LICENSE` file).
+
+Rollease Acmeda and its logo are trademarks of Rollease Acmeda Group. This integration is unofficial and is not affiliated with, endorsed or sponsored by Rollease Acmeda Group.

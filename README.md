@@ -95,6 +95,6 @@ the multi-arch image to GHCR and publishes the GitHub Release. The
 ## License
 
 Apache-2.0 (see [LICENSE](LICENSE)); ported logic under Apache-2.0, see
-[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Automate and Pulse are
-trademarks of Rollease Acmeda; this project is not affiliated with Rollease
-Acmeda.
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+Rollease Acmeda and its logo are trademarks of Rollease Acmeda Group. This integration is unofficial and is not affiliated with, endorsed or sponsored by Rollease Acmeda Group.
