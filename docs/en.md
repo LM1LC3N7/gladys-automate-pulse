@@ -78,4 +78,4 @@ A shade is never a switch: a "turn everything off" never moves it.
   never sooner than the read interval, a restart included.
 - Nothing is a secret here: the hub has no password.
 
-Rollease Acmeda and its logo are trademarks of Rollease Acmeda Group. This integration is unofficial and is not affiliated with, endorsed or sponsored by Rollease Acmeda Group.
+Rollease Acmeda and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by their respective owner.

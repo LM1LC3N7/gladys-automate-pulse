@@ -52,4 +52,4 @@ as aiopulse2 does.
 the same author, under the Apache License 2.0 of this repository (the
 `LICENSE` file).
 
-Rollease Acmeda and its logo are trademarks of Rollease Acmeda Group. This integration is unofficial and is not affiliated with, endorsed or sponsored by Rollease Acmeda Group.
+Rollease Acmeda and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by their respective owner.

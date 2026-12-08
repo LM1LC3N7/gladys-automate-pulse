@@ -82,4 +82,4 @@ bouger.
   compris.
 - Rien n'est secret ici : le hub n'a pas de mot de passe.
 
-Rollease Acmeda et son logo sont des marques de Rollease Acmeda Group. Cette intégration est non officielle, sans lien avec Rollease Acmeda Group ni approuvée par Rollease Acmeda Group.
+Rollease Acmeda et son logo sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec leur titulaire ni approuvée par lui.

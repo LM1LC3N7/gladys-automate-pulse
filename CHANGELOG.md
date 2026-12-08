@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Trademark notice: the holder is now "their respective owner" (the legal entity could not be read on a site of the service)
+
 ## [0.1.5] - 2026-12-08
 
 ### Changed

@@ -161,6 +161,7 @@ up to date at the end of every milestone.
   and four frames split into back-to-back packets (the test fails when the
   parse is deferred). Reports that arrive before the session is set (same
   packet) are kept (4 at most) and applied once it is.
+- 2026-12-08 — Trademark holder: "Rollease Acmeda Group" not found on rolleaseacmeda.com (privacy policy names Rollease Acmeda Pty Ltd and Rollease Acmeda Inc.); notice reads "their respective owner".
 
 ## Next patch
 
